@@ -1,0 +1,8 @@
+{
+  "buildCommand": "npm run build",
+  "outputDirectory": "dist",
+  "rewrites": [
+    { "source": "/vibe/(.*)", "destination": "/vibe/$1" },
+    { "source": "/pair/(.*)", "destination": "/pair/$1" }
+  ]
+}

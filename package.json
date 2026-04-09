@@ -1,0 +1,10 @@
+{
+  "name": "task-manager-deployment",
+  "private": true,
+  "scripts": {
+    "build": "npm run build:vibe && npm run build:pair && npm run prepare:dist",
+    "build:vibe": "cd vibe-version && npm install && npm run build",
+    "build:pair": "cd pair-version && npm install && npm run build",
+    "prepare:dist": "mkdir -p dist/vibe dist/pair && cp -r vibe-version/dist/* dist/vibe/ && cp -r pair-version/dist/* dist/pair/ && cp index.html dist/"
+  }
+}
