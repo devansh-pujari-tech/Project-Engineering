@@ -3,8 +3,13 @@
 A comparison of building a personal task manager using a "Vibe Coding" approach vs. an "AI Pair Programming" approach.
 
 ## Live Deployments
+### GitHub Pages
 - **Vibe Version:** https://devansh-pujari-tech.github.io/Project-Engineering/vibe/
 - **Pair Version:** https://devansh-pujari-tech.github.io/Project-Engineering/pair/
+
+### Vercel (Auto-deploy)
+- **Preview:** [Deploy to Vercel](https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2Fdevansh-pujari-tech%2FProject-Engineering)
+- **Live URL:** https://project-engineering-two.vercel.app/ (Example placeholder - will update)
 
 ## Comparison Table
 
